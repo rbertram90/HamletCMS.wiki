@@ -3,6 +3,8 @@
 The system has been re-written to use a module based framework for individual features similar to many of the popular content management systems. This is still a work in progress to fully separate out the different aspects of the system. Module configuration is done through JSON files, PHP classes for custom models and controllers and templates using Smarty.
 
 ## Configuration
+Configuration files are placed in the root directory for the module. Note for changes to take effect module caches must be reloaded - currently this can only be done through a CLI by running `php app/reloadcaches.php`.
+
 ### info.json
 Provides the basic information on the module - this file is required for the module to be dectected by the system.
 
