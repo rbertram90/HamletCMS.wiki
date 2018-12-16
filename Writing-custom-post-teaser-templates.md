@@ -3,7 +3,7 @@ Blog CMS now allows a blog administrator (with edit settings permission) to chan
 This can be a dangerous feature and any errors in this template will cause your blog to throw an error.
 
 ## Available variables
- * `$post` see documentation for [class Post](https://github.com/rbertram90/blog_cms/wiki/) for available attributes.
+ * `$post` see documentation for [class Post](https://github.com/rbertram90/blog_cms/wiki/Post-model) for available attributes.
  * `$config`
  * `$blog_root_url` this is the absolute path to the blog home page without trailing slash.
  * `$blog_file_dir` this is the relative path to access the blog files (such as css, javascript, image files)
