@@ -1,3 +1,12 @@
+## Initialisation
+Factory models should be initialised through the BlogCMS class, this ensures there is only ever one instance of the class:
+
+    $postsModel = BlogCMS::model("rbwebdesigns\blogcms\BlogPosts\model\Posts");
+    
+    $postsModel->getPostById(17);
+
+See [Post model](https://github.com/rbertram90/blog_cms/wiki/Post-model) for documentation on the data model for individual blog posts.
+
 ## Public methods
 
 ### getPostById(int $postID)
@@ -55,15 +64,22 @@ returns a list of all tags that have been added to posts on a blog
 returns a lists of posts tagged with specified tag
 
 ### getViewsByPost($postid)
+Returns list of users (IP addresses) that have viewed a blog post
 
-### incrementUserView($postid, $userip, $updatedviewcount)
+### incrementUserView(int $postid, string $userip)
+Increments the tally of page views for a blog post + IP address
 
-### recordUserView($postid, $userip)
+### recordUserView(int $postid, string $userip)
+creates a new record in the user views table
 
-### autosavePost($postID, $data)
+### autosavePost(int $postID, array $data)
+Creates or updates an automatically saved blog post - could be previously saved post or completely new
 
-### removeAutosave($postID)
+### removeAutosave(int $postID)
+Remove an automatically saved blog post
 
-### autosaveExists($postID)
+### autosaveExists(int $postID)
+Check if an automatically saved blog post exists
 
 ### getAutosave($postID)
+Get automatically saved data for a blog post
