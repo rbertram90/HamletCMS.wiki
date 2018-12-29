@@ -7,6 +7,8 @@ Factory models should be initialised through the BlogCMS class, this ensures the
 
 See [Post model](https://github.com/rbertram90/blog_cms/wiki/Post-model) for documentation on the data model for individual blog posts.
 
+This class extends rbwebdesigns\core\RBFactory - see the [wiki documentation for RBFactory](https://github.com/rbertram90/core/wiki/RBFactory) for more information.
+
 ## Public methods
 
 ### getPostById(int $postID)
@@ -81,5 +83,5 @@ Remove an automatically saved blog post
 ### autosaveExists(int $postID)
 Check if an automatically saved blog post exists
 
-### getAutosave($postID)
+### getAutosave(int $postID)
 Get automatically saved data for a blog post
