@@ -24,5 +24,7 @@ The code is broken down into modules, some which can optionally be disabled. See
 - Invite other users to contribute to your blog
 - Use custom domain names with a blog
 
+![Functionality map](https://github.com/rbertram90/HamletCMS/wiki/HamletCMS_functionality_map.svg)
+
 ## Current status
 HamletCMS has always been a hobby project, I welcome feedback / suggestions / contributions from others who want to get involved. Under active development, not recommended for production use, has NOT been through rigourous testing & API's are not finalised. If it ever gets used by anyone else then great, but in reality you would be better off choosing a well established CMS such as WordPress or Drupal to name a couple!
