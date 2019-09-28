@@ -1,7 +1,7 @@
-Welcome to the blog_cms wiki!
+Welcome to the HamletCMS wiki!
 
 ## Concept
-Blog CMS is a multi-dimentional content management system:
+HamletCMS is a multi-dimentional content management system:
 
 ### Level 1 - Website front-end
 This is the big umbrella for which all blogs sit under, there is a basic structure in place to help build pages for this website but you are left to your own devices. An understanding of PHP and [Smarty templates](https://www.smarty.net/documentation) is required to produce content for this site (see: [Creating website pages](https://github.com/rbertram90/blog_cms/wiki/Creating-website-pages)). Although some examples are provided, dynamic content will need custom development.
@@ -17,7 +17,7 @@ The code is broken down into modules, some which can optionally be disabled. See
 
 ## Features
 - Create many blogs
-- Create blog posts using Markdown
+- Create blog content using Markdown
 - Automatic thumbnails for images
 - Highly customisable blog settings
 - Configurable post and blog templates
@@ -25,4 +25,4 @@ The code is broken down into modules, some which can optionally be disabled. See
 - Use custom domain names with a blog
 
 ## Current status
-Blog CMS has always been a hobby project, I welcome feedback / suggestions / contributions from others who want to get involved. Under active development, not recommended for production use, has NOT been through rigourous testing & API's are not finalised. If it ever gets used by anyone else then great, but in reality you would be better off choosing a well established CMS such as WordPress or Drupal to name a couple!
+HamletCMS has always been a hobby project, I welcome feedback / suggestions / contributions from others who want to get involved. Under active development, not recommended for production use, has NOT been through rigourous testing & API's are not finalised. If it ever gets used by anyone else then great, but in reality you would be better off choosing a well established CMS such as WordPress or Drupal to name a couple!
