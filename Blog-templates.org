@@ -1,0 +1,29 @@
+Templates consist of the following files:
++ config.json
++ stylesheet.css
++ header.tpl
++ footer.tpl
++ teaser.tpl
++ singlepost.tpl
+Template (.tpl) files are optional. Templates are stored under =/templates/<template name>=.
+
+Currently the blog theme can be changed through the CMS through the settings menu. The list of themes is not currently dynamic and need to be manually added to =src/modules/Settings/templates/template.tpl=. To add a new theme to the list copy one of the existing theme /cards/ (HTML =<div>= element with class =ui card=). The button must have class =js-apply-template= and attribute =data-template-name= with value equal to the name of the directory the template lives. Core templates have preview images stored in =public/images/template_screenshots=.
+
+When a new theme is selected the CMS simply copies these files into the blog directory. Any existing files will be overwritten.
+
+** Config.json
+Example template configuration file. Currently very basic!
+#+BEGIN_EXAMPLE
+{
+    "Layout":
+    {
+        "ColumnCount": 2,
+        "PostsColumn": 1
+    },
+
+    "Includes":
+    {
+        "semantic-ui": true
+    }
+}
+#+END_EXAMPLE 
