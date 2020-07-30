@@ -56,7 +56,7 @@ This class extends rbwebdesigns\core\RBFactory - see the [[/rbertram90/core/wiki
 ** Autosaves (moved to new class)
 
 | *Method signature* | *Return type* | *Notes* |
-| *autosavePost* (int $postID, array $data) | int|boolean | Creates or updates an automatically saved blog post - could be previously saved post or completely new |
+| *autosavePost* (int $postID, array $data) | int/boolean | Creates or updates an automatically saved blog post - could be previously saved post or completely new |
 | *removeAutosave* (int $postID) | boolean | Remove an automatically saved blog post |
 | *autosaveExists* (int $postID) | boolean | Check if an automatically saved blog post exists |
 | *getAutosave* (int $postID) | \rbwebdesigns\HamletCMS\BlogPosts\[[/rbertram90/HamletCMS/wiki/Model:-Blog-post][Post]] | Get automatically saved data for a blog post |
