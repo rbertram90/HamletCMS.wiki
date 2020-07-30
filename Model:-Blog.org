@@ -24,7 +24,7 @@ These are the public methods of the Blog class.
 | resourcePath() | string | Useful for outputing URL path for blog assets (CSS, JS, images) |
 | contributors() | \rbwebdesigns\HamletCMS\User[] | List of contributors |
 | isContributor() | boolean | Is the current user a contributor to the blog |
-| posts() | \rbwebdesigns\HamletCMS\BlogPosts\Post[] | All published(?) posts |
-| latestPost() | \rbwebdesigns\HamletCMS\BlogPosts\Post | The last published post |
+| posts() | \rbwebdesigns\HamletCMS\BlogPosts\[[/rbertram90/HamletCMS/wiki/Model:-Blog-post][Post]][] | All published(?) posts |
+| latestPost() | \rbwebdesigns\HamletCMS\BlogPosts\[[/rbertram90/HamletCMS/wiki/Model:-Blog-post][Post]] | The last published post |
 | config() | array | Get blog config |
 | updateConfig(array $newConfig) | boolean | Save blog config |
