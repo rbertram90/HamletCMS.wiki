@@ -22,7 +22,7 @@ These are the public methods of the Blog class.
 | relativePath() | string | Useful for outputing relative URL path to the blog |
 | url() | string | Relative URL path to the blog, or absolute if using custom domain |
 | resourcePath() | string | Useful for outputing URL path for blog assets (CSS, JS, images) |
-| contributors() | \rbwebdesigns\HamletCMS\User[] | List of contributors |
+| contributors() | \rbwebdesigns\HamletCMS\[[/rbertram90/HamletCMS/wiki/Model:-User][User]][] | List of contributors |
 | isContributor() | boolean | Is the current user a contributor to the blog |
 | posts() | \rbwebdesigns\HamletCMS\BlogPosts\[[/rbertram90/HamletCMS/wiki/Model:-Blog-post][Post]][] | All published(?) posts |
 | latestPost() | \rbwebdesigns\HamletCMS\BlogPosts\[[/rbertram90/HamletCMS/wiki/Model:-Blog-post][Post]] | The last published post |
