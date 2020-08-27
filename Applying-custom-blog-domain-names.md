@@ -5,3 +5,7 @@ By adding a virtual host and pointing it to your blog directory e.g. `/public/bl
 > If using cpanel, create a new **addon domain**.
 
 All of the links on your blog will automatically pick up on the domain, however _(currently)_ there is no setting within the CMS to specify the domain so clicking 'view blog' from the dashboard will not use the custom domain. This will soon be added to the settings menu!
+
+Important - for widgets to load CORS header must be added to the .htaccess file under app directory:
+
+`Header set Access-Control-Allow-Origin: https://your-domain.com`
