@@ -1,12 +1,12 @@
-The system has been re-written to use a module based framework for individual features similar to many of the popular content management systems. This is still a work in progress to fully separate out the different aspects of the system. Module configuration is done through JSON files, PHP classes for custom models and controllers, and templates using Smarty.
+The system has been re-written to use a module based framework for individual features similar to many of the popular content management systems. This is still a work in progress to fully separate out the different aspects of the system. Module configuration is done through JSON files, PHP classes for models and controllers, and templating using Smarty.
 
 **Update January 2020**: Modules are now split into 2 sections: _core_ and _addon_. It's fairly self-explanatory, but core modules are the foundations of HamletCMS such as blogs, posts and users and are all included when the project is cloned. Addon modules are created by anyone. Composer can be used to include addon modules in your project see: [[using composer to install addon modules]].
 
 ## Configuration
-Configuration files are placed in the root directory for the module. Note for changes to take effect module caches must be reloaded - currently this can only be done through a CLI by running `php app/reloadcaches.php`.
+Configuration files are placed in the root directory for the module. Note that for changes to take effect module caches must be reloaded - currently this can be done through the terminal by running `php app/reloadcaches.php` or when logged in as a system admin.
 
 ### info.json
-Provides the basic information on the module - this file is required for the module to be dectected by the system.
+Provides the basic information on the module - this file is required for the module to be detected by the system.
 
     {
         "name": "Post comments",
@@ -26,7 +26,7 @@ Define an array of routes, each with a unique `key`, for paths in format /cms/_[
         {
             "key": "posts.create.markdown",
             "path": "/cms/posts/create/{BLOG_ID}/standard",
-            "controller": "\\rbwebdesigns\\blogcms\\MarkdownPost\\controller\\MarkdownPost",
+            "controller": "\\HamletCMS\\MarkdownPost\\controller\\MarkdownPost",
             "action": "create",
             "permissions": ["create_posts"]
         }
