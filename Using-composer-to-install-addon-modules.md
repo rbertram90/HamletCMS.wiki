@@ -41,7 +41,7 @@ If your package is accessible through composer then simply just composer require
   ],
   "require": {
     ...
-    "vendor/package"
+    "vendor/package": "version"
   }
 }
 ```
