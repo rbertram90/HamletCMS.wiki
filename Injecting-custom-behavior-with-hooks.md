@@ -1,19 +1,21 @@
 Hooks are used to inject content into different core parts of the system.
 
-To use a hook add a public function into the main module php file ([module_name].php) with the function name matching the hook name. Hook parameters are passed in a single function argument as an array.
+To utilise a hook, add a `public` function in a Module.php file within a module's root folder. The function name should match the hook name, parameters are passed in a single argument in an array.
 
 ## Core hook list
 Parameters preceded with ampersand (&) are passed by reference.
-
-### dashboardCounts
-* blogID
-* &counts
 
 ### onGenerateMenu
 * id 
 * &menu
 
+### dashboardCounts
+Top level figures that are shown on the blog dashboard.
+* blogID
+* &counts
+
 ### dashboardPanels
+Content shown in the main body of the dashboard.
 * blog
 * &panels
 
